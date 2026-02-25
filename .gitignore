@@ -1,0 +1,10 @@
+ 
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor files
+.vscode/
+*.sublime-*
+
+# No need to ignore anything else for now
